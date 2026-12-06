@@ -1,0 +1,63 @@
+{
+  "benchmark": "OmniStress-VLM",
+  "seeded_at": "2026-12-06T05:29:06Z",
+  "mode": "offline",
+  "suite_seed": 20260101,
+  "n_tasks": 25,
+  "models": [
+    "gpt-4o",
+    "claude-3.5-sonnet"
+  ],
+  "ground_truth_verified": {
+    "passed": 25,
+    "total": 25,
+    "boxes": 117,
+    "checks_per_sample": 10
+  },
+  "distribution": {
+    "domains": {
+      "charts": 8,
+      "ocr": 8,
+      "spatial": 5,
+      "ui": 4
+    },
+    "stress_levels": {
+      "0": 7,
+      "1": 6,
+      "2": 6,
+      "3": 6
+    }
+  },
+  "records": 50,
+  "sources": {
+    "cache": 50
+  },
+  "task_ids": [
+    "chart-0b729601-5ac1a117-L0",
+    "chart-0b729601-5ac1a117-L1",
+    "chart-0b729601-5ac1a117-L2",
+    "chart-0b729601-5ac1a117-L3",
+    "micro_ocr-54dc7651-810f6c7e-L0",
+    "micro_ocr-54dc7651-810f6c7e-L1",
+    "micro_ocr-54dc7651-810f6c7e-L2",
+    "micro_ocr-54dc7651-810f6c7e-L3",
+    "spatial-2d752a6a-2a99b7b9-L0",
+    "spatial-2d752a6a-2a99b7b9-L1",
+    "spatial-2d752a6a-2a99b7b9-L2",
+    "spatial-2d752a6a-2a99b7b9-L3",
+    "ui_wireframe-43c901ee-7b7f454c-L0",
+    "ui_wireframe-43c901ee-7b7f454c-L1",
+    "ui_wireframe-43c901ee-7b7f454c-L2",
+    "ui_wireframe-43c901ee-7b7f454c-L3",
+    "deceptive_chart-0cd58cc6-8944886c-L0",
+    "deceptive_chart-0cd58cc6-8944886c-L1",
+    "deceptive_chart-0cd58cc6-8944886c-L2",
+    "deceptive_chart-0cd58cc6-8944886c-L3",
+    "large_text-27aae4a6-b821b969-L0",
+    "large_text-27aae4a6-b821b969-L1",
+    "large_text-27aae4a6-b821b969-L2",
+    "large_text-27aae4a6-b821b969-L3",
+    "depth_occlusion-43c243ee-d42f3025-L0"
+  ],
+  "wall_time_s": 0.06
+}

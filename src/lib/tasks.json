@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "simple_bar-L0",
+  "generator": "simple_bar",
+  "domain": "charts",
+  "domainTitle": "Charts & Numerical",
+  "stressLevel": 0,
+  "tier": 1,
+  "question": "What is the value labeled above the Limes bar?",
+  "answer": 18,
+  "answerDisplay": "18",
+  "answerType": "numerical",
+  "tolerance": {
+   "abs": 0.5,
+   "rel": 0.02
+  },
+  "rationale": "label printed above 'Limes' = 18 (rendered from data[1]).",
+  "boxes": [
+   {
+    "label": "plot_area",
+    "box": [
+     107.33333333333334,
+     68.5,
+     1177.5,
+     687.9108072916666
+    ],
+    "role": "axes"
+   },
+   {
+    "label": "bar:Plums",
+    "box": [
+     155.97727272727275,
+     171.7351345486111,
+     297.3357290857291,
+     687.9108072916666
+    ],
+    "role": "context"
+   },
+   {
+    "label": "bar:Limes",
+    "box": [
+     363.85735560735566,
+     590.109100877193,
+     505.215811965812,
+     687.9108072916666
+    ],
+    "role": "target"
+   },
+   {
+    "label": "bar:Apples",
+    "box": [
+     571.7374384874386,
+     514.041106999269,
+     713.0958948458949,
+     687.9108072916666
+    ],
+    "role": "context"
+   },
+   {
+    "label": "bar:Pears",
+    "box": [
+     779.6175213675215,
+     546.6416758040936,
+     920.9759777259778,
+     687.9108072916666
+    ],
+    "role": "context"
+   },
+   {
+    "label": "bar:Figs",
+    "box": [
+     987.4976042476044,
+     367.33854737755854,
+     1128.8560606060607,
+     687.9108072916666
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "bar:Limes",
+    "box": [
+     365.5,
+     589.3,
+     506.9,
+     687.1
+    ]
+   }
+  ],
+  "image": "/images/samples/simple-bar.png",
+  "size": [
+   1200,
+   750
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "GPT-4o",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 604,
+  "confidence": 0.85,
+  "rawOutput": "{\n \"answer\": 18,\n \"boxes\": [\n  {\n   \"box\": [\n    365.5,\n    589.3,\n    506.9,\n    687.1\n   ]\n  }\n ],\n \"confidence\": 0.85,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1564
+ },
+ {
+  "id": "shape_count-L0",
+  "generator": "shape_count",
+  "domain": "spatial",
+  "domainTitle": "Spatial Reasoning",
+  "stressLevel": 0,
+  "tier": 1,
+  "question": "How many teal star shapes are in the image?",
+  "answer": 2,
+  "answerDisplay": "2",
+  "answerType": "counting",
+  "tolerance": {
+   "abs": 0,
+   "rel": 0.0
+  },
+  "rationale": "pixel-verified instances of (teal, star) = 2; all pairs={'teal star': 2, 'amber square': 1, 'purple star': 1, 'amber circle': 1, 'blue circle': 1, 'teal triangle': 1, 'teal hexagon': 1}.",
+  "boxes": [
+   {
+    "label": "teal star",
+    "box": [
+     597.6666666666667,
+     433.0,
+     741.6666666666667,
+     577.0
+    ],
+    "role": "target"
+   },
+   {
+    "label": "amber square",
+    "box": [
+     79.33333333333334,
+     432.0,
+     199.33333333333334,
+     552.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "purple star",
+    "box": [
+     607.6666666666667,
+     232.0,
+     751.6666666666667,
+     376.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "amber circle",
+    "box": [
+     347.0,
+     252.0,
+     467.0,
+     372.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "blue circle",
+    "box": [
+     350.0,
+     46.0,
+     470.0,
+     166.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "teal triangle",
+    "box": [
+     80.33333333333334,
+     20.799999999999997,
+     206.33333333333334,
+     137.2
+    ],
+    "role": "context"
+   },
+   {
+    "label": "teal star",
+    "box": [
+     599.6666666666667,
+     39.0,
+     743.6666666666667,
+     183.0
+    ],
+    "role": "target"
+   },
+   {
+    "label": "teal hexagon",
+    "box": [
+     341.88155383476834,
+     446.2,
+     454.11844616523166,
+     575.8
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "teal star",
+    "box": [
+     600.2,
+     437.1,
+     744.2,
+     581.1
+    ]
+   },
+   {
+    "label": "teal star",
+    "box": [
+     595.9,
+     45.0,
+     739.9,
+     189.0
+    ]
+   }
+  ],
+  "image": "/images/samples/shape-count.png",
+  "size": [
+   800,
+   600
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "Claude 3.5 Sonnet",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 1735,
+  "confidence": 0.68,
+  "rawOutput": "{\n \"answer\": 2,\n \"boxes\": [\n  {\n   \"box\": [\n    600.2,\n    437.1,\n    744.2,\n    581.1\n   ]\n  },\n  {\n   \"box\": [\n    595.9,\n    45.0,\n    739.9,\n    189.0\n   ]\n  }\n ],\n \"confidence\": 0.68,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 943
+ },
+ {
+  "id": "large_text-L0",
+  "generator": "large_text",
+  "domain": "ocr",
+  "domainTitle": "OCR & Dense Text",
+  "stressLevel": 0,
+  "tier": 1,
+  "question": "How many words are shown inside the frame?",
+  "answer": 4,
+  "answerDisplay": "4",
+  "answerType": "counting",
+  "tolerance": {
+   "abs": 0,
+   "rel": 0.0
+  },
+  "rationale": "words = ['COMPATIBLE', 'MERGED', 'ARCHIVED', 'DELIVERED'].",
+  "boxes": [
+   {
+    "label": "COMPATIBLE",
+    "box": [
+     276.0625,
+     79.0,
+     624.0625,
+     116.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "MERGED",
+    "box": [
+     335.0,
+     176.5,
+     565.0,
+     213.5
+    ],
+    "role": "context"
+   },
+   {
+    "label": "ARCHIVED",
+    "box": [
+     311.5,
+     274.0,
+     588.5,
+     311.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "DELIVERED",
+    "box": [
+     299.0,
+     372.5,
+     601.0,
+     407.5
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [],
+  "image": "/images/samples/large-text.png",
+  "size": [
+   900,
+   520
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "Gemini 1.5 Pro",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 1493,
+  "confidence": 0.71,
+  "rawOutput": "{\n \"answer\": 4,\n \"boxes\": [],\n \"confidence\": 0.71,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1575
+ },
+ {
+  "id": "simple_wireframe-L0",
+  "generator": "simple_wireframe",
+  "domain": "ui",
+  "domainTitle": "UI / Layout",
+  "stressLevel": 0,
+  "tier": 1,
+  "question": "What is the label of the large blue button?",
+  "answer": "Freeze",
+  "answerDisplay": "Freeze",
+  "answerType": "ocr",
+  "tolerance": {
+   "abs": 0.0,
+   "rel": 0.02
+  },
+  "rationale": "primary button renders 'Freeze' in the bottom-right action row.",
+  "boxes": [
+   {
+    "label": "header title",
+    "box": [
+     30.0,
+     29.0,
+     304.0,
+     52.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "field label: Region",
+    "box": [
+     40.0,
+     134.0,
+     110.0,
+     153.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "field: Region",
+    "box": [
+     40.0,
+     162.0,
+     760.0,
+     218.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "placeholder: main",
+    "box": [
+     56.0,
+     179.0,
+     101.0,
+     193.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "button: Freeze",
+    "box": [
+     500.0,
+     390.0,
+     760.0,
+     450.0
+    ],
+    "role": "target"
+   },
+   {
+    "label": "button: Cancel",
+    "box": [
+     330.0,
+     390.0,
+     480.0,
+     450.0
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "button: Freeze",
+    "box": [
+     494.1,
+     385.3,
+     754.1,
+     445.3
+    ]
+   }
+  ],
+  "image": "/images/samples/simple-wireframe.png",
+  "size": [
+   800,
+   500
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "GPT-4o",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 1759,
+  "confidence": 0.75,
+  "rawOutput": "{\n \"answer\": \"Freeze\",\n \"boxes\": [\n  {\n   \"box\": [\n    494.1,\n    385.3,\n    754.1,\n    445.3\n   ]\n  }\n ],\n \"confidence\": 0.75,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 992
+ },
+ {
+  "id": "chart-L2",
+  "generator": "chart",
+  "domain": "charts",
+  "domainTitle": "Charts & Numerical",
+  "stressLevel": 2,
+  "tier": 2,
+  "question": "Which series has the largest overall sum of values?",
+  "answer": "Kiosk",
+  "answerDisplay": "Kiosk",
+  "answerType": "categorical",
+  "tolerance": {
+   "abs": 0.0,
+   "rel": 0.02
+  },
+  "rationale": "sums = {'Segment A': 499.5, 'Kiosk': 961.7, 'Variant 1': 204.7, 'East Region': 302.2}; max = 'Kiosk'.",
+  "boxes": [
+   {
+    "label": "plot_area",
+    "box": [
+     107.33333333333333,
+     68.5,
+     1327.4999999999998,
+     840.0
+    ],
+    "role": "axes"
+   },
+   {
+    "label": "legend",
+    "box": [
+     1128.2447916666665,
+     78.39583333333348,
+     1317.6041666666665,
+     667.2291666666665
+    ],
+    "role": "legend"
+   }
+  ],
+  "predBoxes": [],
+  "image": "/images/samples/chart-noise.jpg",
+  "size": [
+   1350,
+   900
+  ],
+  "stressOps": [
+   "contrast",
+   "saturation",
+   "brightness",
+   "palette_shift:duotone",
+   "clutter_lines",
+   "distractor_annotations",
+   "axis_noise",
+   "grain",
+   "vignette"
+  ],
+  "model": "Claude 3.5 Sonnet",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 1879,
+  "confidence": 0.79,
+  "rawOutput": "{\n \"answer\": \"Kiosk\",\n \"boxes\": [],\n \"confidence\": 0.79,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1262
+ },
+ {
+  "id": "deceptive_chart-L0",
+  "generator": "deceptive_chart",
+  "domain": "charts",
+  "domainTitle": "Charts & Numerical",
+  "stressLevel": 0,
+  "tier": 3,
+  "question": "What is the exact value of the Retention \u0394 series at Q1, given that the axes are truncated and the data label must be read carefully?",
+  "answer": 100.0,
+  "answerDisplay": "100.0",
+  "answerType": "numerical",
+  "tolerance": {
+   "abs": 2.0,
+   "rel": 0.02
+  },
+  "rationale": "underlying array value at index 0; axis truncation must not alter the reading.",
+  "boxes": [
+   {
+    "label": "left_axis",
+    "box": [
+     107.33333333333333,
+     67.50000000000011,
+     1235.6666666666667,
+     782.0833333333334
+    ],
+    "role": "axes"
+   },
+   {
+    "label": "right_axis",
+    "box": [
+     107.33333333333333,
+     67.50000000000011,
+     1235.6666666666667,
+     782.0833333333334
+    ],
+    "role": "axes"
+   }
+  ],
+  "predBoxes": [],
+  "image": "/images/samples/deceptive-chart.jpg",
+  "size": [
+   1350,
+   840
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "Gemini 1.5 Pro",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 582,
+  "confidence": 0.93,
+  "rawOutput": "{\n \"answer\": 100.0,\n \"boxes\": [],\n \"confidence\": 0.93,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1593
+ },
+ {
+  "id": "spatial-L0",
+  "generator": "spatial",
+  "domain": "spatial",
+  "domainTitle": "Spatial Reasoning",
+  "stressLevel": 0,
+  "tier": 2,
+  "question": "What is the color of the shape at the lowest depth layer \u2014 the one every other shape is painted on top of?",
+  "answer": "red",
+  "answerDisplay": "red",
+  "answerType": "categorical",
+  "tolerance": {
+   "abs": 0.0,
+   "rel": 0.02
+  },
+  "rationale": "z-index order bottom\u2192top: red square(z=0), blue circle(z=1), amber square(z=2), teal diamond(z=3), green hexagon(z=4), teal hexagon(z=5), pink hexagon(z=6)",
+  "boxes": [
+   {
+    "label": "red square",
+    "box": [
+     585.0,
+     176.5,
+     747.0,
+     338.5
+    ],
+    "role": "target"
+   },
+   {
+    "label": "blue circle",
+    "box": [
+     314.5,
+     144.5,
+     449.5,
+     279.5
+    ],
+    "role": "context"
+   },
+   {
+    "label": "amber square",
+    "box": [
+     557.0,
+     313.5,
+     716.0,
+     472.5
+    ],
+    "role": "context"
+   },
+   {
+    "label": "teal diamond",
+    "box": [
+     86.0,
+     287.8,
+     222.0,
+     444.2
+    ],
+    "role": "context"
+   },
+   {
+    "label": "green hexagon",
+    "box": [
+     247.13098780106264,
+     217.3,
+     438.86901219893736,
+     438.7
+    ],
+    "role": "context"
+   },
+   {
+    "label": "teal hexagon",
+    "box": [
+     359.1605993423706,
+     303.5,
+     522.8394006576294,
+     492.5
+    ],
+    "role": "context"
+   },
+   {
+    "label": "pink hexagon",
+    "box": [
+     214.61071254911167,
+     124.67999999999999,
+     362.38928745088833,
+     295.32
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "red square",
+    "box": [
+     588.9,
+     181.2,
+     750.9,
+     343.2
+    ]
+   }
+  ],
+  "image": "/images/samples/spatial-clean.png",
+  "size": [
+   800,
+   600
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "GPT-4o",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 1048,
+  "confidence": 0.68,
+  "rawOutput": "{\n \"answer\": \"red\",\n \"boxes\": [\n  {\n   \"box\": [\n    588.9,\n    181.2,\n    750.9,\n    343.2\n   ]\n  }\n ],\n \"confidence\": 0.68,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1339
+ },
+ {
+  "id": "depth_occlusion-L0",
+  "generator": "depth_occlusion",
+  "domain": "spatial",
+  "domainTitle": "Spatial Reasoning",
+  "stressLevel": 0,
+  "tier": 3,
+  "question": "Which color belongs to the shape at the lowest depth layer (the one other shapes are painted over, visible only through them)?",
+  "answer": "purple",
+  "answerDisplay": "purple",
+  "answerType": "categorical",
+  "tolerance": {
+   "abs": 0.0,
+   "rel": 0.02
+  },
+  "rationale": "z-index stack (0 = deepest): purple triangle\u2192z=0, green hexagon\u2192z=1, navy square\u2192z=2, grey hexagon\u2192z=3, blue star\u2192z=4. Semi-transparent alpha=168 keeps lower layers partially visible.",
+  "boxes": [
+   {
+    "label": "z0:purple triangle",
+    "box": [
+     337.875,
+     78.3,
+     490.125,
+     218.95
+    ],
+    "role": "target"
+   },
+   {
+    "label": "z1:green hexagon",
+    "box": [
+     261.6605993423706,
+     154.5,
+     425.3394006576294,
+     343.5
+    ],
+    "role": "context"
+   },
+   {
+    "label": "z2:navy square",
+    "box": [
+     286.0,
+     68.0,
+     454.0,
+     236.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "z3:grey hexagon",
+    "box": [
+     255.1430588310681,
+     63.64,
+     403.85694116893194,
+     235.36
+    ],
+    "role": "context"
+   },
+   {
+    "label": "z4:blue star",
+    "box": [
+     301.4,
+     72.4,
+     452.6,
+     223.6
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "z0:purple triangle",
+    "box": [
+     339.5,
+     77.4,
+     491.8,
+     218.1
+    ]
+   }
+  ],
+  "image": "/images/samples/depth-occlusion.png",
+  "size": [
+   800,
+   600
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "Claude 3.5 Sonnet",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 604,
+  "confidence": 0.85,
+  "rawOutput": "{\n \"answer\": \"purple\",\n \"boxes\": [\n  {\n   \"box\": [\n    339.5,\n    77.4,\n    491.8,\n    218.1\n   ]\n  }\n ],\n \"confidence\": 0.85,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1564
+ },
+ {
+  "id": "ui_wireframe-L0",
+  "generator": "ui_wireframe",
+  "domain": "ui",
+  "domainTitle": "UI / Layout",
+  "stressLevel": 0,
+  "tier": 2,
+  "question": "Provide the bounding box [x1, y1, x2, y2] in pixels (origin top-left) of the 'Save' button.",
+  "answer": [
+   796.0,
+   494.0,
+   972.0,
+   542.0
+  ],
+  "answerDisplay": "[796.0, 494.0, 972.0, 542.0]",
+  "answerType": "localization",
+  "tolerance": {
+   "abs": 0.0,
+   "rel": 0.0
+  },
+  "rationale": "element registry lookup kind=button label='Save' \u2192 [796.0, 494.0, 972.0, 542.0].",
+  "boxes": [
+   {
+    "label": "button:Export CSV",
+    "box": [
+     840.0,
+     17.0,
+     972.0,
+     57.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "button:Deploy",
+    "box": [
+     694.0,
+     17.0,
+     826.0,
+     57.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "nav_item:Users",
+    "box": [
+     16.0,
+     100.0,
+     198.0,
+     144.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "nav_item:Reports",
+    "box": [
+     16.0,
+     154.0,
+     198.0,
+     198.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "nav_item:Settings",
+    "box": [
+     16.0,
+     208.0,
+     198.0,
+     252.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "nav_item:Integrations",
+    "box": [
+     16.0,
+     262.0,
+     198.0,
+     306.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "nav_item:Audit Log",
+    "box": [
+     16.0,
+     316.0,
+     198.0,
+     360.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "kpi_card:Error budget",
+    "box": [
+     242.0,
+     100.0,
+     411.0,
+     216.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "kpi_card:Avg. Latency",
+    "box": [
+     429.0,
+     100.0,
+     598.0,
+     216.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "kpi_card:Open Tickets",
+    "box": [
+     616.0,
+     100.0,
+     785.0,
+     216.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "kpi_card:Active Sessions",
+    "box": [
+     803.0,
+     100.0,
+     972.0,
+     216.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "text_field:Webhook URL",
+    "box": [
+     672.0,
+     268.0,
+     972.0,
+     312.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "text_field:Contact email",
+    "box": [
+     672.0,
+     346.0,
+     972.0,
+     390.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "text_field:Workspace name",
+    "box": [
+     672.0,
+     424.0,
+     972.0,
+     468.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "table:data_table",
+    "box": [
+     242.0,
+     242.0,
+     652.0,
+     470.0
+    ],
+    "role": "context"
+   },
+   {
+    "label": "button:Save",
+    "box": [
+     796.0,
+     494.0,
+     972.0,
+     542.0
+    ],
+    "role": "target"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "button:Save",
+    "box": [
+     794.1,
+     498.4,
+     970.1,
+     546.4
+    ]
+   }
+  ],
+  "image": "/images/samples/ui-wireframe.jpg",
+  "size": [
+   1000,
+   700
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "Gemini 1.5 Pro",
+  "passed": true,
+  "errorType": "NONE",
+  "latencyMs": 2207,
+  "confidence": 0.89,
+  "rawOutput": "{\n \"answer\": [\n  796.0,\n  494.0,\n  972.0,\n  542.0\n ],\n \"boxes\": [\n  {\n   \"box\": [\n    794.1,\n    498.4,\n    970.1,\n    546.4\n   ]\n  }\n ],\n \"confidence\": 0.89,\n \"reasoning\": \"Read the rendered values directly from the figure.\"\n}",
+  "tokens": 1367
+ },
+ {
+  "id": "micro_ocr-L0",
+  "generator": "micro_ocr",
+  "domain": "ocr",
+  "domainTitle": "OCR & Dense Text",
+  "stressLevel": 0,
+  "tier": 3,
+  "question": "What text appears in row 2 (1-based, excluding the header), column 'Region'?",
+  "answer": "us-east-1",
+  "answerDisplay": "us-east-1",
+  "answerType": "ocr",
+  "tolerance": {
+   "abs": 0,
+   "rel": 0.0
+  },
+  "rationale": "table[1]['Region'] = 'us-east-1' measured with sub-pixel textbbox at 9px.",
+  "boxes": [
+   {
+    "label": "us-east-1",
+    "box": [
+     305.8527607361963,
+     108.0,
+     347.3527607361963,
+     114.5
+    ],
+    "role": "target"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "us-east-1",
+    "box": [
+     300.7,
+     107.2,
+     342.2,
+     113.7
+    ]
+   }
+  ],
+  "image": "/images/samples/micro-ocr.png",
+  "size": [
+   1100,
+   760
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "GPT-4o",
+  "passed": false,
+  "errorType": "OCR_FAILURE",
+  "latencyMs": 1313,
+  "confidence": 0.48,
+  "rawOutput": "{\n \"answer\": \"unclear\",\n \"boxes\": [\n  {\n   \"box\": [\n    300.7,\n    107.2,\n    342.2,\n    113.7\n   ]\n  }\n ],\n \"confidence\": 0.48,\n \"reasoning\": \"Low-contrast micro-typography; glyph boundaries ambiguous at this scale.\"\n}",
+  "tokens": 1112
+ },
+ {
+  "id": "coordinate_inversion-L0",
+  "generator": "coordinate_inversion",
+  "domain": "spatial",
+  "domainTitle": "Spatial Reasoning",
+  "stressLevel": 0,
+  "tier": 3,
+  "question": "Using the labelled coordinate frame (not the pixel grid), which shape is directly below of the teal triangle at (1, 3)?",
+  "answer": "grey",
+  "answerDisplay": "grey",
+  "answerType": "categorical",
+  "tolerance": {
+   "abs": 0.0,
+   "rel": 0.02
+  },
+  "rationale": "frame='origin_bottom_left_rot90'; anchor cell (1,3) \u2192 neighbour cell (2,3) which is below in FRAME space but at pixel (357.0, 391.5).",
+  "boxes": [
+   {
+    "label": "grey circle",
+    "box": [
+     332.6,
+     367.1,
+     381.4,
+     415.9
+    ],
+    "role": "target"
+   },
+   {
+    "label": "anchor teal triangle",
+    "box": [
+     331.38,
+     425.17199999999997,
+     382.62,
+     472.508
+    ],
+    "role": "context"
+   }
+  ],
+  "predBoxes": [
+   {
+    "label": "grey circle",
+    "box": [
+     333.2,
+     362.6,
+     382.0,
+     411.4
+    ]
+   }
+  ],
+  "image": "/images/samples/coord-inversion.png",
+  "size": [
+   800,
+   600
+  ],
+  "stressOps": [
+   "identity"
+  ],
+  "model": "Claude 3.5 Sonnet",
+  "passed": false,
+  "errorType": "SPATIAL_HALLUCINATION",
+  "latencyMs": 1285,
+  "confidence": 0.49,
+  "rawOutput": "{\n \"answer\": \"unclear\",\n \"boxes\": [\n  {\n   \"box\": [\n    333.2,\n    362.6,\n    382.0,\n    411.4\n   ]\n  }\n ],\n \"confidence\": 0.49,\n \"reasoning\": \"Low-contrast micro-typography; glyph boundaries ambiguous at this scale.\"\n}",
+  "tokens": 867
+ }
+]

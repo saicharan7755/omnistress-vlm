@@ -1,0 +1,41 @@
+# OmniStress-VLM — reproducible local stack
+#
+#   cp .env.example .env      # add API keys (optional — demo mode works offline)
+#   docker compose up --build
+#   open http://localhost:8501
+#
+services:
+  omnistress:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: omnistress-vlm:latest
+    container_name: omnistress-vlm
+    ports:
+      - "8501:8501"
+    # Automatically mounts the local .env file for API keys.
+    # `required: false` keeps `docker compose up` working before .env exists
+    # (Compose ≥ 2.24); older versions: create .env from .env.example first.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # explicit passthrough so values reach the app even without env_file
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      STREAMLIT_SERVER_HEADLESS: "true"
+      STREAMLIT_BROWSER_GATHER_USAGE_STATS: "false"
+    volumes:
+      # persist the pre-baked / growing demo cache across container restarts
+      - ./evaluator/demo_cache.json:/app/evaluator/demo_cache.json
+      # persist any exported bundles written to ./exports
+      - ./exports:/app/exports
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s

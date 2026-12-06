@@ -1,0 +1,290 @@
+[
+ {
+  "model": "GPT-4o",
+  "provider": "openai",
+  "n_tasks": 64,
+  "overall_accuracy": 0.7031,
+  "spatial_score": 0.625,
+  "numerical_precision": 0.8043,
+  "mean_iou": 0.6904,
+  "mean_latency_ms": 1445.7,
+  "total_tokens": 85873,
+  "error_breakdown": {
+   "CALCULATION_ERROR": 7,
+   "SPATIAL_HALLUCINATION": 6,
+   "LOCALIZATION_ERROR": 3,
+   "OCR_FAILURE": 2,
+   "CLASSIFICATION_ERROR": 1
+  },
+  "matrix": {
+   "charts": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.5
+   },
+   "spatial": {
+    "0": 1.0,
+    "1": 0.75,
+    "2": 0.75,
+    "3": 0.0
+   },
+   "ui": {
+    "0": 1.0,
+    "1": 0.75,
+    "2": 0.5,
+    "3": 0.75
+   },
+   "ocr": {
+    "0": 0.75,
+    "1": 0.5,
+    "2": 0.75,
+    "3": 0.5
+   }
+  },
+  "failure_cliff": {
+   "level": 3,
+   "accuracy": 0.4375
+  }
+ },
+ {
+  "model": "Claude 3.5 Sonnet",
+  "provider": "anthropic",
+  "n_tasks": 64,
+  "overall_accuracy": 0.5781,
+  "spatial_score": 0.625,
+  "numerical_precision": 0.7246,
+  "mean_iou": 0.8365,
+  "mean_latency_ms": 1428.7,
+  "total_tokens": 90344,
+  "error_breakdown": {
+   "CALCULATION_ERROR": 7,
+   "CLASSIFICATION_ERROR": 6,
+   "SPATIAL_HALLUCINATION": 6,
+   "OCR_FAILURE": 5,
+   "LOCALIZATION_ERROR": 3
+  },
+  "matrix": {
+   "charts": {
+    "0": 0.5,
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.0
+   },
+   "spatial": {
+    "0": 1.0,
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.5
+   },
+   "ui": {
+    "0": 1.0,
+    "1": 0.75,
+    "2": 1.0,
+    "3": 0.5
+   },
+   "ocr": {
+    "0": 0.5,
+    "1": 0.75,
+    "2": 0.5,
+    "3": 0.25
+   }
+  },
+  "failure_cliff": {
+   "level": 3,
+   "accuracy": 0.3125
+  }
+ },
+ {
+  "model": "GPT-4o mini",
+  "provider": "openai",
+  "n_tasks": 64,
+  "overall_accuracy": 0.5781,
+  "spatial_score": 0.25,
+  "numerical_precision": 0.8402,
+  "mean_iou": 0.7782,
+  "mean_latency_ms": 1510.6,
+  "total_tokens": 86869,
+  "error_breakdown": {
+   "SPATIAL_HALLUCINATION": 12,
+   "CALCULATION_ERROR": 5,
+   "CLASSIFICATION_ERROR": 4,
+   "LOCALIZATION_ERROR": 3,
+   "OCR_FAILURE": 3
+  },
+  "matrix": {
+   "charts": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.25,
+    "3": 0.25
+   },
+   "spatial": {
+    "0": 0.5,
+    "1": 0.25,
+    "2": 0.25,
+    "3": 0.0
+   },
+   "ui": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.25
+   },
+   "ocr": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.75,
+    "3": 0.0
+   }
+  },
+  "failure_cliff": {
+   "level": 3,
+   "accuracy": 0.125
+  }
+ },
+ {
+  "model": "Gemini 1.5 Pro",
+  "provider": "google",
+  "n_tasks": 64,
+  "overall_accuracy": 0.4844,
+  "spatial_score": 0.5,
+  "numerical_precision": 0.7041,
+  "mean_iou": 0.5857,
+  "mean_latency_ms": 1316.4,
+  "total_tokens": 90001,
+  "error_breakdown": {
+   "CALCULATION_ERROR": 9,
+   "SPATIAL_HALLUCINATION": 8,
+   "LOCALIZATION_ERROR": 6,
+   "CLASSIFICATION_ERROR": 5,
+   "OCR_FAILURE": 5
+  },
+  "matrix": {
+   "charts": {
+    "0": 0.75,
+    "1": 0.5,
+    "2": 0.5,
+    "3": 0.0
+   },
+   "spatial": {
+    "0": 0.75,
+    "1": 0.25,
+    "2": 0.75,
+    "3": 0.25
+   },
+   "ui": {
+    "0": 1.0,
+    "1": 0.25,
+    "2": 0.75,
+    "3": 0.25
+   },
+   "ocr": {
+    "0": 0.5,
+    "1": 0.75,
+    "2": 0.5,
+    "3": 0.0
+   }
+  },
+  "failure_cliff": {
+   "level": 1,
+   "accuracy": 0.4375
+  }
+ },
+ {
+  "model": "Qwen2-VL 7B (open)",
+  "provider": "openrouter",
+  "n_tasks": 64,
+  "overall_accuracy": 0.2656,
+  "spatial_score": 0.25,
+  "numerical_precision": 0.6485,
+  "mean_iou": 0.3588,
+  "mean_latency_ms": 1483.5,
+  "total_tokens": 89524,
+  "error_breakdown": {
+   "SPATIAL_HALLUCINATION": 12,
+   "CALCULATION_ERROR": 10,
+   "LOCALIZATION_ERROR": 10,
+   "OCR_FAILURE": 10,
+   "CLASSIFICATION_ERROR": 5
+  },
+  "matrix": {
+   "charts": {
+    "0": 1.0,
+    "1": 0.75,
+    "2": 0.0,
+    "3": 0.0
+   },
+   "spatial": {
+    "0": 0.5,
+    "1": 0.25,
+    "2": 0.25,
+    "3": 0.0
+   },
+   "ui": {
+    "0": 0.25,
+    "1": 0.0,
+    "2": 0.25,
+    "3": 0.0
+   },
+   "ocr": {
+    "0": 0.75,
+    "1": 0.0,
+    "2": 0.25,
+    "3": 0.0
+   }
+  },
+  "failure_cliff": {
+   "level": 1,
+   "accuracy": 0.25
+  }
+ },
+ {
+  "model": "LLaVA-1.6 7B (open)",
+  "provider": "openrouter",
+  "n_tasks": 64,
+  "overall_accuracy": 0.1875,
+  "spatial_score": 0.125,
+  "numerical_precision": 0.4662,
+  "mean_iou": 0.4299,
+  "mean_latency_ms": 1314.5,
+  "total_tokens": 86707,
+  "error_breakdown": {
+   "CALCULATION_ERROR": 14,
+   "SPATIAL_HALLUCINATION": 14,
+   "OCR_FAILURE": 10,
+   "CLASSIFICATION_ERROR": 7,
+   "LOCALIZATION_ERROR": 7
+  },
+  "matrix": {
+   "charts": {
+    "0": 0.0,
+    "1": 0.25,
+    "2": 0.0,
+    "3": 0.0
+   },
+   "spatial": {
+    "0": 0.5,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0
+   },
+   "ui": {
+    "0": 0.5,
+    "1": 0.25,
+    "2": 0.0,
+    "3": 0.5
+   },
+   "ocr": {
+    "0": 0.75,
+    "1": 0.25,
+    "2": 0.0,
+    "3": 0.0
+   }
+  },
+  "failure_cliff": {
+   "level": 0,
+   "accuracy": 0.4375
+  }
+ }
+]
